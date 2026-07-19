@@ -1,17 +1,10 @@
-# excelerate_next_app
+# Excelerate Mobile Application
 
-A new Flutter project.
+## Project Vision & Objectives
+Excelerate Connect is a cross-platform Flutter application built to improve engagement within the experiential learning ecosystem. It offers a centralized interface for discovering programs, tracking deadlines, and managing workflows.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Navigation Flow Structure
+- **Login Screen** -> Directs users to the main application hub.
+- **Home Dashboard** -> Hub showcasing active items, recent announcements, and global notices.
+- **Program Listing** -> An accessible directory filtering available courses and tracking progress.
+- **Program Details** -> Context screen featuring dedicated forms for feedback and interactive submission actions.
